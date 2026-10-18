@@ -57,8 +57,9 @@ jupyter notebook heart_failure_analysis.ipynb                        # notebook 
 ```
 
 ## Roadmap
-1. Compare logistic regression with a tree-based model and report calibration.
-2. Add confidence intervals for the AUC (bootstrap).
+1. Add bootstrap confidence intervals for the AUC.
+2. Compare logistic regression with a tree-based model.
+3. Report probability calibration.
 
 ## Tech stack
 Python 3, Pandas, NumPy, SciPy, scikit-learn, Matplotlib, Jupyter
