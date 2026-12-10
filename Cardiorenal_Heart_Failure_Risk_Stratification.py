@@ -1,9 +1,9 @@
 """Heart failure clinical records: feature engineering and risk flags.
 
 Usage:
-    python Cardiorenal-Heart-Failure-Risk-Stratification.py            # report only
-    python Cardiorenal-Heart-Failure-Risk-Stratification.py --export   # also save processed CSV
-    python Cardiorenal-Heart-Failure-Risk-Stratification.py --data heart_failure_clinical_records.csv   # extended file
+    python Cardiorenal_Heart_Failure_Risk_Stratification.py            # report only
+    python Cardiorenal_Heart_Failure_Risk_Stratification.py --export   # also save processed CSV
+    python Cardiorenal_Heart_Failure_Risk_Stratification.py --data heart_failure_clinical_records.csv   # extended file
 """
 
 import argparse
