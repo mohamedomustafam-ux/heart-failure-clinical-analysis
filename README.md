@@ -9,7 +9,7 @@ This is a learning project on a public dataset. Results are exploratory and are 
 | File | Rows | Notes |
 |---|---|---|
 | `heart_failure_clinical_records_dataset.csv` | 299 | **Original dataset (default).** 299 heart failure patients, Faisalabad Institute of Cardiology and Allied Hospital, Pakistan, 2015. No duplicates, no missing values. |
-| `heart_failure_clinical_records.csv` | 5,000 | Expanded version downloaded from Kaggle *(https://www.kaggle.com/datasets/aadarshvelu/heart-failure-prediction-clinical-records/data , Uploader : Aadarsh ​​velu)*. Only **1,320 unique rows** (3,680 exact copies). 296 of the 299 original patients appear in it; how the rest was generated is not documented. Used only for comparison. |
+| `heart_failure_clinical_records.csv` | 5,000 | Expanded version downloaded from Kaggle *(https://www.kaggle.com/datasets/aadarshvelu/heart-failure-prediction-clinical-records/data , Uploader : Aadarsh velu)*. Only **1,320 unique rows** (3,680 exact copies). 296 of the 299 original patients appear in it; how the rest was generated is not documented (some academic sources describe it as synthetic). Used only for comparison. |
 
 **Source and citation (original data):** Chicco D., Jurman G. "Machine learning can predict survival of patients with heart failure from serum creatinine and ejection fraction alone." *BMC Medical Informatics and Decision Making* 20, 16 (2020). https://doi.org/10.1186/s12911-020-1023-5. Hosted by the UCI Machine Learning Repository (id 519, CC BY 4.0): https://archive.ics.uci.edu/dataset/519/heart+failure+clinical+records
 
@@ -45,16 +45,20 @@ Figures are saved in `figures/` for both files (`heart_failure_clinical_records_
 - Small sample, no external validation, no hyper-parameter tuning.
 
 ## How to run
+
 ```bash
 git clone https://github.com/mohamedomustafam-ux/heart-failure-clinical-analysis.git
 cd heart-failure-clinical-analysis
 pip install -r requirements.txt
 
-python Cardiorenal-Heart-Failure-Risk-Stratification.py --export    # feature engineering + report (original data)
+python Cardiorenal_Heart_Failure_Risk_Stratification.py --export    # feature engineering + report (original data)
 python heart_failure_modeling.py                                     # statistics, model, figures (original data)
 python heart_failure_modeling.py --data heart_failure_clinical_records.csv   # same, expanded file
-jupyter notebook heart_failure_analysis.ipynb                        # notebook version
+jupyter notebook heart_failure_analysis.ipynb   # notebook version: features, chi-square test, baseline model (original data)
 ```
+
+## License 
+Code: [MIT](LICENSE). Original dataset: CC BY 4.0 (Chicco & Jurman, UCI). The expanded Kaggle file (uploader: Aadarsh Velu) is listed there as CC0; it appears to derive from the UCI data, so the citation above still applies. The processed CSV is derived from the original dataset.
 
 ## Roadmap
 1. Add bootstrap confidence intervals for the AUC.
